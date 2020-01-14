@@ -49,7 +49,7 @@ The grade assignment will be based on:
 
 The course will be organized into weekly lectures consisting of a combination of electronic slides, whiteboard problem solving, and computational demonstrations. Students are expected to ask and answer questions in class. 
 
-[[https://github.com/steviep42/bios534_spring_2019/blob/master/pics/course_struct.png]]
+[[https://github.com/steviep42/bios534_spring_2020/blob/master/pics/course_struct.png]]
 
 ## Course Policies
 
