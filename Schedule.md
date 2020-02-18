@@ -3,7 +3,7 @@
 Topics and dates are subject to change as the semester progresses. 
 
 | Event | Topic | Date | 
-|----------|------------------|
+|----------|------------------|------------|
 | Lecture 1	| Introduction | 01/14/20 |
 | Lecture 2	| Bayesian Decision Theory | 01/16/20 |
 | Lecture 3	| Density Estimation and KNN | 01/21/20 |
