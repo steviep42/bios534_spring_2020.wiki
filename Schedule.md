@@ -23,8 +23,8 @@ Topics and dates are subject to change as the semester progresses.
 | SPRING BREAK | NO LECTURE | 03/09/20 - 03/13/20 | 
 | Lecture 17	| R and caret tutorial | 03/17/20 |
 | Lecture 18	| Lab: Data wrangling | 03/19/20 |
-| Lecture 19	| Guest Lectures | 03/24/20 |
-| Lecture 20	| Performance metrics | 03/26/20 |
+| Lecture 19	| Guest Lecture | 03/24/20 |
+| Lecture 20	| Performance Metrics | 03/26/20 |
 | Lecture 21	| Lab: Build NN from scratch | 03/31/20 |
 | Lecture 22	| Clustering | 04/02/20 |
 | Lecture 23	| Clustering | 04/07/20 |
